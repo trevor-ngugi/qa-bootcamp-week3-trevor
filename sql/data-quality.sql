@@ -23,14 +23,3 @@ SELECT * from products p WHERE  p.stock <0;
 
 -- Every order has at least one item.
 SELECT * from order_items oi WHERE oi.quantity =1
-
-
-
-
-
-
-
-
-
-
-
